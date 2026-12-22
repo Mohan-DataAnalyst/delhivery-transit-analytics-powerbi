@@ -4,7 +4,7 @@ I built this dashboard to find out how much longer real trips take than the esti
 
 This is my own portfolio project. It is not connected to Delhivery and they have not approved it. The red, black and grey colours are inspired by Delhivery's look, and the name and logo are shown only for context.
 
-![Executive Overview](screenshots/01-executive-overview.png)
+![Executive Overview](01-executive-overview.png)
 
 ## Business questions
 
@@ -111,7 +111,7 @@ About 50.7% of legs finish within twice their OSRM time.
 
 - `Delhivery_Power_Bi.pbix`: the dashboard. Open it with Power BI Desktop.
 - `DAX_measures.md`: all the measures and calculated columns, with a short note on each.
-- `screenshots/`: images of the dashboard.
+- `01-executive-overview.png`: screenshot of the Executive Overview.
 
 To refresh the data, open Transform data, pick the `delhivery_data` query, and point the Source step to your copy of the CSV.
 
@@ -121,4 +121,4 @@ Power BI Desktop, Power Query and DAX.
 
 ## Author
 
-Mohan. LinkedIn: add your profile link here.
+Mohan. LinkedIn: https://www.linkedin.com/in/endala-mohan-3b8515270
