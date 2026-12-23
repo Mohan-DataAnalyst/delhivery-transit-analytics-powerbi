@@ -74,9 +74,9 @@ Goal: bring the typical leg closer to the OSRM estimate by cutting time spent at
 - The chart subtitles are written for the full data. They do not change with the slicers.
 
 ## 📁 Files
-- `Delhivery_Power_Bi.pbix`: the dashboard. Open it with Power BI Desktop.
-- `DAX_measures.md`: all the measures and calculated columns, with a short note on each.
-- `01-executive-overview.png`: screenshot of the Executive Overview.
+- [Delhivery_Power_Bi.pbix](https://github.com/Mohan-DataAnalyst/delhivery-transit-analytics-powerbi/raw/main/Delhivery_Power_Bi.pbix): the dashboard. Click to download, then open it with Power BI Desktop.
+- [DAX_measures.md](DAX_measures.md): all the measures and calculated columns, with a short note on each.
+- [01-executive-overview.png](01-executive-overview.png): screenshot of the Executive Overview.
 
 To refresh the data, open Transform data, pick the `delhivery_data` query, and point the Source step to your copy of the CSV.
 
